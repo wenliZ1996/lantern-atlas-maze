@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #07151c; }
+body {
+  display: grid; place-items: center; min-height: 100vh; overflow: hidden;
+  font-family: Georgia, "Times New Roman", serif; color: #f3e5c3;
+}
+#stage { position: relative; width: min(100vw, 160vh); aspect-ratio: 8 / 5; }
+#game { display: block; width: 100%; height: 100%; border-radius: 10px; cursor: crosshair; }
+#overlay {
+  position: absolute; inset: 0; display: grid; place-items: center;
+  background: rgba(4, 18, 24, 0.45);
+}
+#overlay.hidden { display: none; }
+#card {
+  width: min(560px, 86%); text-align: center; padding: 34px 44px 28px;
+  background: linear-gradient(160deg, rgba(16, 44, 52, 0.97), rgba(9, 30, 40, 0.97));
+  border: 2px solid #c9a24d; border-radius: 18px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.65), inset 0 0 0 5px rgba(201, 162, 77, 0.14);
+}
+#card-title { margin: 0 0 10px; font-size: 52px; letter-spacing: 1px; color: #ffd97a; text-shadow: 0 3px 0 #7a5514; }
+#card-text { margin: 0 auto 14px; font-size: 19px; line-height: 1.5; color: #f3e5c3; }
+#card-stats { font-size: 21px; line-height: 1.65; color: #bfe3d8; min-height: 0; }
+#card-stats b { color: #ffd97a; }
+#card-button {
+  margin-top: 18px; padding: 13px 34px; font: inherit; font-size: 21px; font-weight: bold;
+  color: #2a1c05; background: linear-gradient(#ffe29a, #e8b64c);
+  border: 2px solid #8a6414; border-radius: 999px; cursor: pointer;
+  box-shadow: 0 5px 0 #8a6414;
+}
+#card-button:hover { filter: brightness(1.07); }
+#card-button:active { transform: translateY(3px); box-shadow: 0 2px 0 #8a6414; }
+#card-keys { margin: 18px 0 0; font-size: 14.5px; line-height: 1.7; color: #9fc4ba; }
