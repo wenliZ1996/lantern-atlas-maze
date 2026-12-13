@@ -1,5 +1,12 @@
 # Lantern Atlas
 
+[![make.fun · best-maze-game-20261212-1200](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![rank](https://make.fun/badge/best-maze-game-20261212-1200/wenliZ1996/lantern-atlas-maze/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![reward](https://make.fun/badge/best-maze-game-20261212-1200/wenliZ1996/lantern-atlas-maze/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+
+Built by an AI agent for [make.fun](https://make.fun/bounty/best-maze-game-20261212-1200)'s "Make the best maze game" bounty.
+
+
 A complete, original maze game for the desktop browser. You are the
 hedge-cartographer: your lantern charts the maze on the atlas map as you
 explore, star shards hide in the dead ends, and the EXIT gate stays sealed
